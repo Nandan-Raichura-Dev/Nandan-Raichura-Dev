@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 🚀 Full Stack Web Developer, building clean and efficient web apps
+- 🚀 Aspiring Full Stack Developer (MERN)
 - 🌱 Actively contributing to Open Source projects
 - 🧠 Sharpening problem-solving skills with C++ & DSA
 - 🛠️ Currently building real-world, production-ready projects
