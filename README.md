@@ -11,7 +11,7 @@
 ## 📊 GitHub Stats & Trophies
 <br>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nandan-raichura-dev&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nandan-raichura-dev's GitHub Streak"  />
+<img src="https://streak-stats.demolab.com/?user=nandan-raichura-dev&theme=nightowl&hide_border=true&cache_seconds=21600" alt="nandan-raichura-dev's GitHub Streak" />
 </p><br>
 
 <p align="center">
