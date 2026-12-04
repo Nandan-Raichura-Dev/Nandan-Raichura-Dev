@@ -9,18 +9,20 @@
 - 🛠️ Currently building real-world, production-ready projects
 
 ## 📊 GitHub Stats & Trophies
+<br>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=nandan-raichura-dev&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nandan-raichura-dev's GitHub Streak"  />
-</p>
+</p><br>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="Nandan Raichura's GitHub Trophies" />
-</p>
+</p><br>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="nandan-raichura-dev's Activity Graph" />
 </p>
 
 ## 🛠️ Languages & Tools
+<br>
 
 <table align="center">
   <tr>
@@ -59,13 +61,15 @@
       <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="46" height="46" style="margin: 4px;" />
     </td>
   </tr>
-</table>
+</table>>
 
 ## 🔗 Connect with Me
+<br>
 <p align="center"><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=YOUR-EMAIL@gmail.com&amp;su=Connecting%20with%20Nandan%20Raichura" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 ## 💭 Random Dev Thoughts
 
+<br>
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </p>
