@@ -61,7 +61,7 @@
       <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="46" height="46" style="margin: 4px;" />
     </td>
   </tr>
-</table>>
+</table>
 
 ## 🔗 Connect with Me
 <br>
