@@ -8,19 +8,6 @@
 - 🧠 Sharpening problem-solving skills with C++ & DSA
 - 🛠️ Currently building real-world, production-ready projects
 
-## 📊 GitHub Stats & Trophies
-<br>
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=nandan-raichura-dev&theme=nightowl&hide_border=true&cache_seconds=21600" alt="nandan-raichura-dev's GitHub Streak" />
-</p><br>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="Nandan Raichura's GitHub Trophies" />
-</p><br>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="nandan-raichura-dev's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 <br>
 
@@ -62,6 +49,21 @@
     </td>
   </tr>
 </table>
+
+## 📊 GitHub Stats & Trophies
+<br>
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=nandan-raichura-dev&theme=nightowl&hide_border=true&cache_seconds=21600" alt="nandan-raichura-dev's GitHub Streak" />
+</p><br>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="Nandan Raichura's GitHub Trophies" />
+</p><br>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nandan-raichura-dev&theme=github-dark&mode=dark" alt="nandan-raichura-dev's Activity Graph" />
+</p>
+
+
 
 ## 🔗 Connect with Me
 <br>
